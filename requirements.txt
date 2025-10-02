@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+yfinance
+llama-index
+langgraph
+langsmith
+streamlit
+python-dotenv
+pandas
